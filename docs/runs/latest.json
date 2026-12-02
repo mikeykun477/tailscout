@@ -1,0 +1,536 @@
+{
+  "ranAt": "2026-12-02T03:40:25.905Z",
+  "mode": "public",
+  "discovered": 40,
+  "briefs": [
+    {
+      "poolAddress": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "baseTokenAddress": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "title": "TROLL — score 80/100 · PAPER_BUY $230",
+      "summary": "TROLL / SOL scores 80/100 and is rated PAPER_BUY: strongest on liquidity (100/100), weakest on momentum (45.8/100), with $1.88M of liquidity and a -9.7% 24h move. No risk flags triggered.",
+      "bullets": [
+        "Liquidity: $1.88M reserve against $22.38M FDV (8.4% backed) — liquidity score 100/100.",
+        "Volume trend: $177.8K in the last hour vs a $16.8K/h 24h run-rate ($402.3K total) — accelerating, score 100/100.",
+        "Momentum: -7.7% (1h), -11.4% (6h), -9.7% (24h) at $0.0224 — momentum score 45.8/100.",
+        "Pool age: 590.4 days old on pumpswap — maturity score 60/100.",
+        "Breadth & balance: 542 unique traders in 24h, buyers are 56% of trader flow — breadth 76.5/100, balance 81.5/100.",
+        "Risk flags: none triggered."
+      ],
+      "score": {
+        "total": 80,
+        "liquidity": 100,
+        "volumeTrend": 100,
+        "momentum": 45.8,
+        "age": 60,
+        "breadth": 76.5,
+        "balance": 81.5,
+        "flags": []
+      },
+      "decision": {
+        "action": "PAPER_BUY",
+        "sizeUsd": 230,
+        "rationale": [
+          "Composite score 80/100 against $1.88M of pool liquidity.",
+          "Liquidity 100/100 and breadth 76.5/100 clear the buy bar; paper size $230 scales with the score.",
+          "No risk flags triggered."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.022403986365354685,
+        "reserveUsd": 1879807.5267,
+        "fdvUsd": 22375816.043664,
+        "volume24hUsd": 402282.315241204,
+        "volume1hUsd": 177784.562142225,
+        "priceChange24hPct": -9.674,
+        "priceChange1hPct": -7.678,
+        "poolAgeHours": 14169.166640277777,
+        "uniqueTraders24h": 542
+      }
+    },
+    {
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "baseTokenAddress": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "title": "SI — score 75/100 · PAPER_BUY $170",
+      "summary": "SI / NVDAx scores 75/100 and is rated PAPER_BUY: strongest on trader breadth (91.7/100), weakest on buy/sell balance (50.9/100), with $492.2K of liquidity and a +50.4% 24h move. Risk flags: fdv-inflated.",
+      "bullets": [
+        "Liquidity: $492.2K reserve against $14.62M FDV (3.4% backed) — liquidity score 84/100.",
+        "Volume trend: $100.5K in the last hour vs a $42.6K/h 24h run-rate ($1.02M total) — accelerating, score 83.5/100.",
+        "Momentum: -5.3% (1h), +3.2% (6h), +50.4% (24h) at $0.0147 — momentum score 59.5/100.",
+        "Pool age: 71.5 days old on raydium — maturity score 60.4/100.",
+        "Breadth & balance: 1,624 unique traders in 24h, buyers are 58% of trader flow — breadth 91.7/100, balance 50.9/100.",
+        "Risk flags: fdv-inflated — factor these into position sizing."
+      ],
+      "score": {
+        "total": 75,
+        "liquidity": 84,
+        "volumeTrend": 83.5,
+        "momentum": 59.5,
+        "age": 60.4,
+        "breadth": 91.7,
+        "balance": 50.9,
+        "flags": [
+          "fdv-inflated"
+        ]
+      },
+      "decision": {
+        "action": "PAPER_BUY",
+        "sizeUsd": 170,
+        "rationale": [
+          "Composite score 75/100 against $492.2K of pool liquidity.",
+          "Liquidity 84/100 and breadth 91.7/100 clear the buy bar; paper size $170 scales with the score.",
+          "Risk flags: fdv-inflated."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.014707239395822129,
+        "reserveUsd": 492229.0499,
+        "fdvUsd": 14622003.9266332,
+        "volume24hUsd": 1022142.27112567,
+        "volume1hUsd": 100479.195645062,
+        "priceChange24hPct": 50.41,
+        "priceChange1hPct": -5.261,
+        "poolAgeHours": 1715.9235847222221,
+        "uniqueTraders24h": 1624
+      }
+    },
+    {
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "baseTokenAddress": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "symbol": "Warren",
+      "title": "Warren — score 75/100 · PAPER_BUY $170",
+      "summary": "Warren / BRK.Bx scores 75/100 and is rated PAPER_BUY: strongest on trader breadth (100/100), weakest on pool maturity (52/100), with $155.4K of liquidity and a +8494.0% 24h move. Risk flags: overheated.",
+      "bullets": [
+        "Liquidity: $155.4K reserve against $2.18M FDV (7.1% backed) — liquidity score 72.3/100.",
+        "Volume trend: $1.45M in the last hour vs a $178.1K/h 24h run-rate ($4.28M total) — accelerating, score 98.9/100.",
+        "Momentum: +142.9% (1h), +8494.0% (6h), +8494.0% (24h) at $0.1059 — momentum score 52.3/100.",
+        "Pool age: 4.4 hours old on raydium — maturity score 52/100.",
+        "Breadth & balance: 10,981 unique traders in 24h, buyers are 58% of trader flow — breadth 100/100, balance 60.2/100.",
+        "Risk flags: overheated — factor these into position sizing."
+      ],
+      "score": {
+        "total": 75,
+        "liquidity": 72.3,
+        "volumeTrend": 98.9,
+        "momentum": 52.3,
+        "age": 52,
+        "breadth": 100,
+        "balance": 60.2,
+        "flags": [
+          "overheated"
+        ]
+      },
+      "decision": {
+        "action": "PAPER_BUY",
+        "sizeUsd": 170,
+        "rationale": [
+          "Composite score 75/100 against $155.4K of pool liquidity.",
+          "Liquidity 72.3/100 and breadth 100/100 clear the buy bar; paper size $170 scales with the score.",
+          "Risk flags: overheated."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.10587932070928101,
+        "reserveUsd": 155358.5262,
+        "fdvUsd": 2183203.0941,
+        "volume24hUsd": 4275316.44561653,
+        "volume1hUsd": 1446039.79521466,
+        "priceChange24hPct": 8493.984,
+        "priceChange1hPct": 142.948,
+        "poolAgeHours": 4.378029166666667,
+        "uniqueTraders24h": 10981
+      }
+    },
+    {
+      "poolAddress": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "baseTokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "symbol": "Bonk",
+      "title": "Bonk — score 73/100 · PAPER_BUY $140",
+      "summary": "Bonk / USDC scores 73/100 and is rated PAPER_BUY: strongest on volume trend (100/100), weakest on momentum (49.1/100), with $262.5K of liquidity and a -3.8% 24h move. Risk flags: wash-risk, fdv-inflated.",
+      "bullets": [
+        "Liquidity: $262.5K reserve against $188.13M FDV (0.1% backed) — liquidity score 70.5/100.",
+        "Volume trend: $1.04M in the last hour vs a $68.9K/h 24h run-rate ($1.65M total) — accelerating, score 100/100.",
+        "Momentum: +0.5% (1h), -1.1% (6h), -3.8% (24h) at $0.00000215 — momentum score 49.1/100.",
+        "Pool age: 215.1 days old on meteora — maturity score 60/100.",
+        "Breadth & balance: 4,084 unique traders in 24h, buyers are 53% of trader flow — breadth 96/100, balance 53/100.",
+        "Risk flags: wash-risk, fdv-inflated — factor these into position sizing."
+      ],
+      "score": {
+        "total": 73,
+        "liquidity": 70.5,
+        "volumeTrend": 100,
+        "momentum": 49.1,
+        "age": 60,
+        "breadth": 96,
+        "balance": 53,
+        "flags": [
+          "wash-risk",
+          "fdv-inflated"
+        ]
+      },
+      "decision": {
+        "action": "PAPER_BUY",
+        "sizeUsd": 140,
+        "rationale": [
+          "Composite score 73/100 against $262.5K of pool liquidity.",
+          "Liquidity 70.5/100 and breadth 96/100 clear the buy bar; paper size $140 scales with the score.",
+          "Risk flags: wash-risk, fdv-inflated."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.0000021530202579221432,
+        "reserveUsd": 262469.6833,
+        "fdvUsd": 188128295.62217,
+        "volume24hUsd": 1653980.47779155,
+        "volume1hUsd": 1039267.70649543,
+        "priceChange24hPct": -3.808,
+        "priceChange1hPct": 0.527,
+        "poolAgeHours": 5162.534973611111,
+        "uniqueTraders24h": 4084
+      }
+    },
+    {
+      "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "baseTokenAddress": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "title": "USELESS — score 72/100 · PAPER_BUY $130",
+      "summary": "USELESS / SOL scores 72/100 and is rated PAPER_BUY: strongest on liquidity (100/100), weakest on momentum (48.6/100), with $2.61M of liquidity and a +1.3% 24h move. Risk flags: fdv-inflated.",
+      "bullets": [
+        "Liquidity: $2.61M reserve against $88.86M FDV (2.9% backed) — liquidity score 100/100.",
+        "Volume trend: $95.7K in the last hour vs a $74.2K/h 24h run-rate ($1.78M total) — accelerating, score 62.7/100.",
+        "Momentum: -2.6% (1h), -5.7% (6h), +1.3% (24h) at $0.0894 — momentum score 48.6/100.",
+        "Pool age: 215.2 days old on raydium — maturity score 60/100.",
+        "Breadth & balance: 2,575 unique traders in 24h, buyers are 49% of trader flow — breadth 93.2/100, balance 50.6/100.",
+        "Risk flags: fdv-inflated — factor these into position sizing."
+      ],
+      "score": {
+        "total": 72,
+        "liquidity": 100,
+        "volumeTrend": 62.7,
+        "momentum": 48.6,
+        "age": 60,
+        "breadth": 93.2,
+        "balance": 50.6,
+        "flags": [
+          "fdv-inflated"
+        ]
+      },
+      "decision": {
+        "action": "PAPER_BUY",
+        "sizeUsd": 130,
+        "rationale": [
+          "Composite score 72/100 against $2.61M of pool liquidity.",
+          "Liquidity 100/100 and breadth 93.2/100 clear the buy bar; paper size $130 scales with the score.",
+          "Risk flags: fdv-inflated."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.0893900053857775,
+        "reserveUsd": 2609196.3826,
+        "fdvUsd": 88861856.7775529,
+        "volume24hUsd": 1781563.44376267,
+        "volume1hUsd": 95670.557093214,
+        "priceChange24hPct": 1.27,
+        "priceChange1hPct": -2.613,
+        "poolAgeHours": 5163.619973611111,
+        "uniqueTraders24h": 2575
+      }
+    },
+    {
+      "poolAddress": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "baseTokenAddress": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "title": "CATE — score 67/100 · WATCH",
+      "summary": "CATE / SOL scores 67/100 and is rated WATCH: strongest on liquidity (98.7/100), weakest on volume trend (27.3/100), with $1.43M of liquidity and a +17.1% 24h move. No risk flags triggered.",
+      "bullets": [
+        "Liquidity: $1.43M reserve against $20.07M FDV (7.1% backed) — liquidity score 98.7/100.",
+        "Volume trend: $27.0K in the last hour vs a $66.7K/h 24h run-rate ($1.60M total) — decelerating, score 27.3/100.",
+        "Momentum: -3.8% (1h), -9.9% (6h), +17.1% (24h) at $0.0208 — momentum score 50.1/100.",
+        "Pool age: 128.5 days old on pumpswap — maturity score 60/100.",
+        "Breadth & balance: 3,172 unique traders in 24h, buyers are 56% of trader flow — breadth 96/100, balance 65.6/100.",
+        "Risk flags: none triggered."
+      ],
+      "score": {
+        "total": 67,
+        "liquidity": 98.7,
+        "volumeTrend": 27.3,
+        "momentum": 50.1,
+        "age": 60,
+        "breadth": 96,
+        "balance": 65.6,
+        "flags": []
+      },
+      "decision": {
+        "action": "WATCH",
+        "sizeUsd": 0,
+        "rationale": [
+          "Composite score 67/100 against $1.43M of pool liquidity.",
+          "Close to actionable: volume trend 27.3/100 and momentum 50.1/100 need one more confirming cycle.",
+          "No risk flags triggered."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.020816813285174058,
+        "reserveUsd": 1426518.5849,
+        "fdvUsd": 20070311.2622019,
+        "volume24hUsd": 1601654.63219,
+        "volume1hUsd": 26990.5585457906,
+        "priceChange24hPct": 17.073,
+        "priceChange1hPct": -3.774,
+        "poolAgeHours": 3083.128584722222,
+        "uniqueTraders24h": 3172
+      }
+    },
+    {
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "baseTokenAddress": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "title": "CLAUDIA — score 65/100 · WATCH",
+      "summary": "CLAUDIA / SOL scores 65/100 and is rated WATCH: strongest on trader breadth (100/100), weakest on volume trend (26.9/100), with $584.4K of liquidity and a +90.6% 24h move. Risk flags: fdv-inflated.",
+      "bullets": [
+        "Liquidity: $584.4K reserve against $13.61M FDV (4.3% backed) — liquidity score 86.1/100.",
+        "Volume trend: $173.3K in the last hour vs a $413.0K/h 24h run-rate ($9.91M total) — decelerating, score 26.9/100.",
+        "Momentum: +3.1% (1h), +3.3% (6h), +90.6% (24h) at $0.0144 — momentum score 60.6/100.",
+        "Pool age: 56.1 days old on pumpswap — maturity score 60.9/100.",
+        "Breadth & balance: 11,889 unique traders in 24h, buyers are 53% of trader flow — breadth 100/100, balance 49.8/100.",
+        "Risk flags: fdv-inflated — factor these into position sizing."
+      ],
+      "score": {
+        "total": 65,
+        "liquidity": 86.1,
+        "volumeTrend": 26.9,
+        "momentum": 60.6,
+        "age": 60.9,
+        "breadth": 100,
+        "balance": 49.8,
+        "flags": [
+          "fdv-inflated"
+        ]
+      },
+      "decision": {
+        "action": "WATCH",
+        "sizeUsd": 0,
+        "rationale": [
+          "Composite score 65/100 against $584.4K of pool liquidity.",
+          "Close to actionable: volume trend 26.9/100 and momentum 60.6/100 need one more confirming cycle.",
+          "Risk flags: fdv-inflated."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.014380828938466034,
+        "reserveUsd": 584350.5038,
+        "fdvUsd": 13607311.7384694,
+        "volume24hUsd": 9911651.17556615,
+        "volume1hUsd": 173266.80842494,
+        "priceChange24hPct": 90.591,
+        "priceChange1hPct": 3.053,
+        "poolAgeHours": 1345.9321958333333,
+        "uniqueTraders24h": 11889
+      }
+    },
+    {
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "baseTokenAddress": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "title": "mihao — score 65/100 · WATCH",
+      "summary": "mihao / SOL scores 65/100 and is rated WATCH: strongest on trader breadth (95.8/100), weakest on volume trend (44.3/100), with $281.6K of liquidity and a -5.2% 24h move. No risk flags triggered.",
+      "bullets": [
+        "Liquidity: $281.6K reserve against $4.49M FDV (6.3% backed) — liquidity score 79.4/100.",
+        "Volume trend: $33.9K in the last hour vs a $40.4K/h 24h run-rate ($969.4K total) — decelerating, score 44.3/100.",
+        "Momentum: -3.7% (1h), -13.6% (6h), -5.2% (24h) at $0.00477 — momentum score 46.1/100.",
+        "Pool age: 37.5 days old on pumpswap — maturity score 61.6/100.",
+        "Breadth & balance: 3,115 unique traders in 24h, buyers are 57% of trader flow — breadth 95.8/100, balance 70.3/100.",
+        "Risk flags: none triggered."
+      ],
+      "score": {
+        "total": 65,
+        "liquidity": 79.4,
+        "volumeTrend": 44.3,
+        "momentum": 46.1,
+        "age": 61.6,
+        "breadth": 95.8,
+        "balance": 70.3,
+        "flags": []
+      },
+      "decision": {
+        "action": "WATCH",
+        "sizeUsd": 0,
+        "rationale": [
+          "Composite score 65/100 against $281.6K of pool liquidity.",
+          "Close to actionable: volume trend 44.3/100 and momentum 46.1/100 need one more confirming cycle.",
+          "No risk flags triggered."
+        ]
+      },
+      "metrics": {
+        "priceUsd": 0.0047746864825129135,
+        "reserveUsd": 281610.1253,
+        "fdvUsd": 4492005.32188358,
+        "volume24hUsd": 969366.803062159,
+        "volume1hUsd": 33860.6121140352,
+        "priceChange24hPct": -5.171,
+        "priceChange1hPct": -3.728,
+        "poolAgeHours": 898.9530291666666,
+        "uniqueTraders24h": 3115
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "poolAddress": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "symbol": "TROLL",
+      "score": 80,
+      "action": "PAPER_BUY"
+    },
+    {
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "symbol": "SI",
+      "score": 75,
+      "action": "PAPER_BUY"
+    },
+    {
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "symbol": "Warren",
+      "score": 75,
+      "action": "PAPER_BUY"
+    },
+    {
+      "poolAddress": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "symbol": "Bonk",
+      "score": 73,
+      "action": "PAPER_BUY"
+    },
+    {
+      "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "symbol": "USELESS",
+      "score": 72,
+      "action": "PAPER_BUY"
+    },
+    {
+      "poolAddress": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "symbol": "CATE",
+      "score": 67,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "symbol": "CLAUDIA",
+      "score": 65,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "symbol": "mihao",
+      "score": 65,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "symbol": "ZEC",
+      "score": 65,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "symbol": "BRK.Bx",
+      "score": 65,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+      "symbol": "DCTY",
+      "score": 63,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "symbol": "TRUMP",
+      "score": 61,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "symbol": "BUFFETT",
+      "score": 59,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "symbol": "JOB",
+      "score": 59,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "symbol": "INFINITE",
+      "score": 58,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+      "symbol": "PUMPCHAN",
+      "score": 58,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+      "symbol": "baton",
+      "score": 58,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "symbol": "STONK",
+      "score": 56,
+      "action": "WATCH"
+    },
+    {
+      "poolAddress": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "symbol": "Pois",
+      "score": 55,
+      "action": "WATCH"
+    }
+  ],
+  "paperPortfolio": [
+    {
+      "poolAddress": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "symbol": "TROLL",
+      "entryPriceUsd": 0.022403986365354685,
+      "sizeUsd": 230,
+      "openedAt": "2026-12-02T03:40:25.905Z"
+    },
+    {
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "symbol": "SI",
+      "entryPriceUsd": 0.014707239395822129,
+      "sizeUsd": 170,
+      "openedAt": "2026-12-02T03:40:25.905Z"
+    },
+    {
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "symbol": "Warren",
+      "entryPriceUsd": 0.10587932070928101,
+      "sizeUsd": 170,
+      "openedAt": "2026-12-02T03:40:25.905Z"
+    },
+    {
+      "poolAddress": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "symbol": "Bonk",
+      "entryPriceUsd": 0.0000021530202579221432,
+      "sizeUsd": 140,
+      "openedAt": "2026-12-02T03:40:25.905Z"
+    },
+    {
+      "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "symbol": "USELESS",
+      "entryPriceUsd": 0.0893900053857775,
+      "sizeUsd": 130,
+      "openedAt": "2026-12-02T03:40:25.905Z"
+    }
+  ],
+  "attestation": {
+    "txSignature": "RY4yGRiJUQ1QfZEzPh8HMrFybxhdhNkMxqJAY1NGkE3hCenw3DYPhXyifrD3hpnzSFfw4dkebkHSHrio87oxEvw",
+    "explorerUrl": "https://explorer.solana.com/tx/RY4yGRiJUQ1QfZEzPh8HMrFybxhdhNkMxqJAY1NGkE3hCenw3DYPhXyifrD3hpnzSFfw4dkebkHSHrio87oxEvw?cluster=devnet",
+    "memo": "tailscout/v1 cycle=2026-12-02T03:40:25.905Z decisions=8 top=TROLL:80:PAPER_BUY,SI:75:PAPER_BUY,Warren:75:PAPER_BUY sha256=9f5c0148373fb31e8f25ad8c69e1dc84a170ecfda842246b0565f369bcdd12aa"
+  }
+}

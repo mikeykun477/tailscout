@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TailScout — Autonomous Long-Tail Research Agent</title>
+  <meta name="description" content="TailScout is an autonomous AI agent that discovers, scores and paper-trades long-tail Solana tokens using CoinGecko onchain data." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.35" />
+          <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.6" />
+          <circle cx="20" cy="20" r="5" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <line x1="20" y1="20" x2="31" y2="9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="27.5" cy="12.5" r="2.4" fill="currentColor" />
+          <circle cx="20" cy="20" r="1.8" fill="currentColor" />
+        </svg>
+        <div class="brand-text">
+          <h1>TailScout</h1>
+          <p class="tagline">Autonomous long-tail research agent for Solana</p>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Data source">
+          <button type="button" id="mode-live" class="seg-btn is-active" aria-pressed="true">Live</button>
+          <button type="button" id="mode-recorded" class="seg-btn" aria-pressed="false">Recorded</button>
+        </div>
+        <button type="button" id="run-cycle" class="btn-primary">Run agent cycle</button>
+      </div>
+    </header>
+
+    <section class="statusbar" aria-label="Agent status">
+      <div class="status-items" aria-live="polite">
+        <span class="status-item">
+          <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+          <span class="status-label">Agent</span>
+          <span class="status-value" id="status-state">Starting…</span>
+        </span>
+        <span class="status-item">
+          <span class="status-label">Data mode</span>
+          <span class="status-value" id="status-mode">Live · GeckoTerminal public</span>
+        </span>
+        <span class="status-item">
+          <span class="status-label">Last cycle</span>
+          <span class="status-value mono" id="status-time">—</span>
+        </span>
+        <span class="status-item">
+          <span class="status-label">Pools discovered</span>
+          <span class="status-value mono" id="status-pools">0</span>
+        </span>
+        <span class="status-item">
+          <span class="status-label">Briefs</span>
+          <span class="status-value mono" id="status-briefs">0</span>
+        </span>
+      </div>
+      <ol class="pipeline" aria-label="Agent pipeline">
+        <li class="stage" id="stage-discover">Discover</li>
+        <li class="stage" id="stage-score">Score</li>
+        <li class="stage" id="stage-decide">Decide</li>
+        <li class="stage" id="stage-brief">Brief</li>
+        <li class="stage" id="stage-attest">Attest</li>
+      </ol>
+    </section>
+
+    <main class="grid">
+      <section class="panel panel-discovery" aria-labelledby="discovery-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="discovery-title">Discovery</h2>
+            <p class="panel-sub">Trending and newly created Solana pools, scored and ranked by the agent. Select a row to open its research brief.</p>
+          </div>
+          <span class="credit">Data by Coingecko API</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="discovery-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-symbol">Pool</th>
+                <th scope="col" class="num"><button type="button" class="th-sort" data-sort="price">Price</button></th>
+                <th scope="col" class="num"><button type="button" class="th-sort" data-sort="reserve">Reserve</button></th>
+                <th scope="col" class="num"><button type="button" class="th-sort" data-sort="volume">Volume 24h</button></th>
+                <th scope="col" class="num"><button type="button" class="th-sort" data-sort="change">Change 24h</button></th>
+                <th scope="col" class="num"><button type="button" class="th-sort is-sorted" data-sort="score">Score</button></th>
+                <th scope="col">Agent action</th>
+              </tr>
+            </thead>
+            <tbody id="discovery-body"></tbody>
+          </table>
+          <p class="empty-state" id="discovery-empty">No pools yet. Run an agent cycle to discover the long tail.</p>
+        </div>
+        <p class="panel-foot">Data by Coingecko API · GeckoTerminal onchain endpoints (Solana)</p>
+      </section>
+
+      <section class="panel panel-brief" aria-labelledby="brief-panel-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="brief-panel-title">Research Brief</h2>
+            <p class="panel-sub">Score breakdown, risk flags and the agent's reasoning for the selected pool.</p>
+          </div>
+          <span class="credit">Data by Coingecko API</span>
+        </div>
+
+        <p class="empty-state" id="brief-empty">Select a pool in Discovery to read its brief.</p>
+
+        <div id="brief-content" hidden>
+          <div class="brief-head">
+            <div class="brief-head-main">
+              <h3 id="brief-title">—</h3>
+              <p class="brief-pair" id="brief-pair">—</p>
+            </div>
+            <div class="brief-head-side">
+              <div class="brief-score">
+                <span class="brief-score-num mono" id="brief-score-num">—</span>
+                <span class="brief-score-label">/ 100</span>
+              </div>
+              <span id="brief-action"></span>
+            </div>
+          </div>
+          <p class="brief-summary" id="brief-summary"></p>
+
+          <div class="chart-block">
+            <div class="chart-head">
+              <span class="micro-label">Price · OHLCV</span>
+              <span class="chart-note" id="chart-note"></span>
+            </div>
+            <div class="chart-wrap" id="chart-wrap">
+              <canvas id="ohlcv-chart" height="190" aria-label="OHLCV candlestick chart"></canvas>
+              <p class="chart-msg" id="chart-msg" hidden></p>
+            </div>
+          </div>
+
+          <div class="brief-cols">
+            <div class="brief-col">
+              <h4 class="micro-label">Score breakdown</h4>
+              <div id="score-bars"></div>
+              <h4 class="micro-label">Risk flags</h4>
+              <div class="flag-list" id="risk-flags"></div>
+            </div>
+            <div class="brief-col">
+              <h4 class="micro-label">Key metrics</h4>
+              <dl class="metrics" id="brief-metrics"></dl>
+            </div>
+          </div>
+
+          <h4 class="micro-label">Brief</h4>
+          <ul class="bullet-list" id="brief-bullets"></ul>
+
+          <div class="decision-box">
+            <h4 class="micro-label">Agent decision</h4>
+            <p class="decision-line" id="decision-line"></p>
+            <ul class="bullet-list" id="decision-rationale"></ul>
+          </div>
+
+          <p class="address-line">
+            <span class="micro-label">Pool</span>
+            <code class="mono" id="brief-address">—</code>
+            <button type="button" class="btn-ghost" id="copy-address">Copy</button>
+          </p>
+        </div>
+        <p class="panel-foot">Data by Coingecko API · Scores computed by the TailScout engine</p>
+      </section>
+
+      <section class="panel panel-portfolio" aria-labelledby="portfolio-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="portfolio-title">Watchlist &amp; Paper Portfolio</h2>
+            <p class="panel-sub">Pools the agent is watching, and the paper positions it has opened. PnL updates every cycle.</p>
+          </div>
+          <span class="credit">Data by Coingecko API</span>
+        </div>
+
+        <h3 class="micro-label">Watchlist</h3>
+        <ul class="watchlist" id="watchlist"></ul>
+        <p class="empty-state" id="watchlist-empty">Nothing on the watchlist yet.</p>
+
+        <h3 class="micro-label portfolio-heading">Paper portfolio</h3>
+        <div class="table-wrap">
+          <table class="data-table portfolio-table" id="portfolio-table">
+            <thead>
+              <tr>
+                <th scope="col">Token</th>
+                <th scope="col" class="num">Entry</th>
+                <th scope="col" class="num">Current</th>
+                <th scope="col" class="num">Size</th>
+                <th scope="col" class="num">PnL</th>
+              </tr>
+            </thead>
+            <tbody id="portfolio-body"></tbody>
+          </table>
+          <p class="empty-state" id="portfolio-empty">No paper positions yet — the agent opens one when a pool clears the Paper buy bar.</p>
+        </div>
+        <div class="portfolio-totals" id="portfolio-totals" hidden>
+          <span>Invested <strong class="mono" id="totals-invested">—</strong></span>
+          <span>Value <strong class="mono" id="totals-value">—</strong></span>
+          <span>Total PnL <strong class="mono" id="totals-pnl">—</strong></span>
+        </div>
+        <p class="panel-foot">Data by Coingecko API · Paper trading only — no real funds move</p>
+      </section>
+
+      <section class="panel panel-journal" aria-labelledby="journal-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="journal-title">Agent Journal</h2>
+            <p class="panel-sub">Decisions from the latest cycle, plus the most recent on-chain attestation.</p>
+          </div>
+          <span class="credit">Data by Coingecko API</span>
+        </div>
+
+        <div class="attestation" id="attestation" hidden>
+          <h3 class="micro-label">Latest devnet attestation</h3>
+          <p class="attestation-memo" id="attestation-memo"></p>
+          <p class="attestation-tx">
+            <span class="micro-label">Tx</span>
+            <a id="attestation-link" href="#" target="_blank" rel="noopener noreferrer">—</a>
+          </p>
+          <p class="attestation-run" id="attestation-run"></p>
+        </div>
+
+        <ol class="journal-list" id="journal-list"></ol>
+        <p class="empty-state" id="journal-empty">The journal fills in after the first cycle.</p>
+        <p class="panel-foot">Data by Coingecko API · Cycle digests are attested on Solana devnet</p>
+      </section>
+    </main>
+
+    <footer class="pagefoot">
+      <span>Data by Coingecko API</span>
+      <span class="foot-sep" aria-hidden="true">·</span>
+      <span>TailScout paper-trades only. Nothing here is financial advice.</span>
+      <span class="foot-sep" aria-hidden="true">·</span>
+      <span>Built for the Long Tail hackathon — AI agents track</span>
+    </footer>
+  </div>
+
+  <noscript>
+    <p style="padding:16px;font-family:system-ui,sans-serif">TailScout needs JavaScript to run the agent in your browser.</p>
+  </noscript>
+  <script src="./app.js" defer></script>
+</body>
+</html>

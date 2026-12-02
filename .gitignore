@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.keypair.json
+agent-wallet.json
+runs/*.local.json
+.DS_Store
