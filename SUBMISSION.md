@@ -1,5 +1,8 @@
 # Superteam Earn submission — Long Tail (AI agents track)
 
+Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data
+Deadline: 15 Dec 2026, 23:59 UTC. Demo video: max 3 minutes (script in DEMO-SCRIPT.md runs ~100 seconds).
+
 ## Title
 TailScout — Autonomous Long-Tail Research Agent for Solana
 
@@ -21,6 +24,7 @@ The same deterministic engine runs in the Node agent and in the public web demo,
 - Live demo: https://mikeykun477.github.io/tailscout/
 - Repository: https://github.com/mikeykun477/tailscout
 - Example devnet attestation: https://explorer.solana.com/tx/RY4yGRiJUQ1QfZEzPh8HMrFybxhdhNkMxqJAY1NGkE3hCenw3DYPhXyifrD3hpnzSFfw4dkebkHSHrio87oxEvw?cluster=devnet
+- Screenshots: in the repository README (Discovery, Research Brief, Watchlist & Paper Portfolio, Agent Journal) and under `docs/screenshots/`
 
 ## Track
 AI agents
@@ -38,4 +42,4 @@ The agent's decision journal is written to Solana devnet (Memo program): one tra
 TypeScript, Node 24, @solana/web3.js, esbuild. Deterministic engine shared between agent and browser; 34/34 unit tests passing.
 
 ## Demo video
-(link to be added after recording — script in DEMO-SCRIPT.md)
+(link to be added after recording — script in DEMO-SCRIPT.md; keep under the 3-minute limit, record in Mikey's own voice over the live demo)
